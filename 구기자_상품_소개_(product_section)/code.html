@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Goji Farm - Product Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#C02C38",
+              "background-light": "#F8F5F2",
+              "background-dark": "#1a1817",
+              "text-light": "#4A4441",
+              "text-dark": "#e0dcd9",
+              "accent-green": "#A3B18A",
+              "accent-ochre": "#DDA15E",
+            },
+            fontFamily: {
+              "display": ["Work Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-text-light/10 px-4 md:px-10 lg:px-20 py-3 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-50">
+<div class="flex items-center gap-3 text-text-light dark:text-text-dark">
+<div class="text-primary w-6 h-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">Goji Farm</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center gap-8">
+<a class="text-sm font-medium leading-normal hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium leading-normal hover:text-primary" href="#">Our Story</a>
+<a class="text-sm font-medium leading-normal text-primary" href="#">Products</a>
+<a class="text-sm font-medium leading-normal hover:text-primary" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-text-light/10 dark:bg-text-dark/10 text-text-light dark:text-text-dark hover:bg-text-light/20 dark:hover:bg-text-dark/20 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">search</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-text-light/10 dark:bg-text-dark/10 text-text-light dark:text-text-dark hover:bg-text-light/20 dark:hover:bg-text-dark/20 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">shopping_bag</span>
+</button>
+<button class="hidden md:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90">
+<span class="truncate">Shop Now</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="px-4 md:px-10 lg:px-20 py-10 flex-1">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
+<!-- Left Column: Image Gallery & Details -->
+<div class="lg:col-span-3 flex flex-col gap-8">
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between gap-3">
+<div class="flex flex-col gap-2">
+<p class="text-4xl lg:text-5xl font-black leading-tight tracking-[-0.033em]">Sun-Kissed Goji Berries</p>
+<p class="text-base font-normal leading-normal text-text-light/70 dark:text-text-dark/70">Direct from Our Family Farm in Ningxia</p>
+</div>
+</div>
+<!-- Image Grid (Product Gallery) -->
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl" data-alt="Close up of fresh goji berries on the vine in a sunlit field" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA14uQRTAOQ5WwvvjSg0oJ3DcO5yaaQQC-J4vVxHDm7fyeXDfZ1ABmPBFzp2TOrw5wKTTa4hBWhR3Mwh_sOxu9bRNDkG3M03312ollNQeTOeiaH-VCD7hK_a29Bxx6M2n-hqB_OPm56fnfkNPXiM6GdG6_QRRxdgbGT-eGv5C0Ot0HQuontk-t2BKSBRXfmjkV04T4Z9feL0utV7Nxa-R19s0buL8kXKFu4ET0ejUX7yVsXSzh7TLDplsqF_uXx5WNiFSZRQcW2Wq7p");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="A handful of dried goji berries showing their texture and color" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBsgLilPKTo36q0mQaardaVje7cjX3lrRcGEk8cgO7UJTTLhQJQd0qzf6qmmcKhGYZiAesACTVBPg28EE5iCj2vl0QYWyryoS_ZoET6lw4qoGVJJ_ZFuV9aGEmC1xxl_cw45yw2FQ08e_5vevH2NCkcvsk-1sN66ymHUj6j12zdwYAr8ptLY-KAu-UN1NOXecXNmyHn7RYaecQP9JrTjjXbjqXuTYbpdMvu9gvJM86tOVuy3PUvKl6ctKNnP3L-KAH3qkx6ut9nxsfk");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Eco-friendly packaging for the goji berries on a rustic wooden table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTCyX9CEoSMVNMENz4ZA8_GahitgCJgOa-5T40G3RWaYGP3sxMIAEi8FiIJv9OwnbJLRZEuGvroJUziVbKP3e5INCR--pBCM_Q3uLAc_I_u0wOpzn05uHGGor9G_EBqcHXcWbPw_M7lwvYSj5avO_UQtrN7FJONIp5IdC7QKhnVnPoVulziNaVIrDGyq1yJocz-Y2L6eqUEL0orchwZ0SAMtIvu3yJ2VS01Wswnltu7XKxHMZ4TnOTVHLxJAac7RiTshttQGlRK0Gk");'></div>
+</div>
+</div>
+<!-- Text Grid (Icon-based Feature List) -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4">
+<div class="flex flex-1 gap-3 rounded-lg border border-text-light/10 p-4 items-center bg-text-light/5 dark:bg-text-dark/5">
+<div class="text-accent-ochre"><span class="material-symbols-outlined">wb_sunny</span></div>
+<h2 class="text-base font-bold leading-tight">Sun-Dried</h2>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-text-light/10 p-4 items-center bg-text-light/5 dark:bg-text-dark/5">
+<div class="text-accent-green"><span class="material-symbols-outlined">health_and_safety</span></div>
+<h2 class="text-base font-bold leading-tight">Low-Pesticide</h2>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-text-light/10 p-4 items-center bg-text-light/5 dark:bg-text-dark/5">
+<div class="text-primary"><span class="material-symbols-outlined">groups</span></div>
+<h2 class="text-base font-bold leading-tight">Family Farmed</h2>
+</div>
+</div>
+<!-- Accordion/Tabs for Detailed Information -->
+<div class="flex flex-col gap-2">
+<!-- Our Process -->
+<details class="group rounded-lg bg-text-light/5 dark:bg-text-dark/5 p-4" open="">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="text-lg font-semibold">Our Farm's Promise</h3>
+<span class="transition-transform duration-300 group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="mt-4 text-sm leading-relaxed text-text-light/80 dark:text-text-dark/80">
+<p>From our soil to your spoon, we promise complete transparency. We nurture our land with sustainable practices, manage water responsibly, and use a low-pesticide approach to bring you the purest goji berries possible. Each berry is hand-picked at peak ripeness and naturally sun-dried to lock in flavor and nutrients, then packed with care in eco-conscious materials.</p>
+</div>
+</details>
+<!-- Quality Guide -->
+<details class="group rounded-lg bg-text-light/5 dark:bg-text-dark/5 p-4">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="text-lg font-semibold">Understanding Goji Quality</h3>
+<span class="transition-transform duration-300 group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="mt-4 text-sm leading-relaxed text-text-light/80 dark:text-text-dark/80">
+<p>Not all goji berries are created equal. Look for a vibrant, deep red color—a sign of freshness and high antioxidant content. Our berries are plump and have a sweet, slightly tangy aroma. They are large-grade, ensuring a chewy texture and rich flavor perfect for snacking, teas, and recipes.</p>
+</div>
+</details>
+<!-- Safety & Shipping -->
+<details class="group rounded-lg bg-text-light/5 dark:bg-text-dark/5 p-4">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="text-lg font-semibold">Safety &amp; Shipping Info</h3>
+<span class="transition-transform duration-300 group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="mt-4 text-sm leading-relaxed text-text-light/80 dark:text-text-dark/80">
+<p>Your trust is our priority. We adhere to strict food safety standards throughout cultivation and processing. While not certified organic (a costly process for small farms), our practices exceed many organic standards. We ship all orders within 24 hours from our farm, with an expected delivery time of 3-5 business days.</p>
+</div>
+</details>
+</div>
+</div>
+<!-- Right Column: Purchase Card -->
+<div class="lg:col-span-2">
+<div class="sticky top-28 p-6 rounded-xl border border-text-light/10 shadow-sm bg-background-light dark:bg-background-dark flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<p class="text-3xl font-bold">$18.99 <span class="text-base font-normal text-text-light/70 dark:text-text-dark/70">/ 250g bag</span></p>
+<p class="text-sm text-accent-green font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">check_circle</span>
+                                        In Stock - Ships within 24 hours
+                                    </p>
+</div>
+<div class="border-t border-text-light/10"></div>
+<div class="flex flex-col gap-3">
+<label class="text-sm font-semibold" for="quantity">Quantity</label>
+<div class="flex items-center border border-text-light/20 rounded-lg p-1 w-fit">
+<button class="flex items-center justify-center size-8 rounded-md hover:bg-text-light/10 dark:hover:bg-text-dark/10">
+<span class="material-symbols-outlined text-xl">remove</span>
+</button>
+<input class="w-12 text-center border-none bg-transparent focus:ring-0" id="quantity" type="text" value="1"/>
+<button class="flex items-center justify-center size-8 rounded-md hover:bg-text-light/10 dark:hover:bg-text-dark/10">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+<button class="flex w-full min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90">
+<span class="truncate">Add to Cart</span>
+</button>
+<p class="text-xs text-center text-text-light/60 dark:text-text-dark/60">30-day money-back guarantee</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Customer Testimonials Section -->
+<div class="max-w-7xl mx-auto mt-16 lg:mt-24">
+<div class="text-center mb-8">
+<h2 class="text-3xl font-bold tracking-tight">From Our Customers</h2>
+<p class="mt-2 text-text-light/70 dark:text-text-dark/70">Real stories from people who love our goji berries.</p>
+</div>
+<!-- Carousel -->
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch p-4 gap-6">
+<!-- Testimonial Card 1 -->
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl border border-text-light/10 bg-text-light/5 dark:bg-text-dark/5 p-6 min-w-80 max-w-sm">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="Customer enjoying a bowl of yogurt with goji berries on top" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAfe58oZmfvhacYWCELYxxBP_esdGDs1Fcqe4pI-PvN_b4WNKghE6TvaxttXwZ5gNpw0kZFgrLyPrs2YaIfW55mxZahCoVoonJRb9wt-8MHMkpBUQJ_zQx8f-oWsiP8G0xzigUWGFIR5fqpK5-H-GyCy1Qhv08CkyMXeckmylIbWBU9T538XI_e1cO_0iQLngtEy4Qng98Yaj2LZYV4APlzfA0uOe0H0iYXuGSxSBEa5aKjpMUuQfh1DxSJktoFyjIGG-uVnBu3PdKI");'></div>
+<div>
+<p class="text-base font-medium leading-normal">"The quality is just incredible. You can taste the sunshine in every berry. My morning oatmeal has never been better!"</p>
+<p class="mt-3 text-sm font-normal leading-normal text-text-light/70 dark:text-text-dark/70">- Sarah K.</p>
+</div>
+</div>
+<!-- Testimonial Card 2 -->
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl border border-text-light/10 bg-text-light/5 dark:bg-text-dark/5 p-6 min-w-80 max-w-sm">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="Close-up of a hand holding a handful of dried goji berries" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDzvl_C8pi31y-75tvYahU15SzXNCVKaeTPuR1kDF7taugBjfUqWknm25R8RN6Dca9lHfaLOvBeAMGKvoaXOIjJ_JFbaFDLGwcbSbxe2QI7kLHzrcYVCLL3wP16GSPABD3EKQaqHj23rupZS6rpSHKokySrbnXyGmGuo9rzCm2A7cq2h3tH_MUki98djWRMXlScvWdd5JuP0Ires8bF96OjaNF3UCfpjJ2WREyxhXLItxj1uAJ_jygKMwTHnXVtZZ35dB0ZTiLjlVRs");'></div>
+<div>
+<p class="text-base font-medium leading-normal">"I love knowing exactly where my food comes from. The transparency and story of Goji Farm made me a loyal customer."</p>
+<p class="mt-3 text-sm font-normal leading-normal text-text-light/70 dark:text-text-dark/70">- Michael R.</p>
+</div>
+</div>
+<!-- Testimonial Card 3 -->
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl border border-text-light/10 bg-text-light/5 dark:bg-text-dark/5 p-6 min-w-80 max-w-sm">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="A cup of herbal tea with goji berries steeping inside" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvQDa1NnxRICa-qxWbWsCPoxI-ldmL4pZecVCPpPPfoNJKQm8-SFOZMKN4ZL3YX2NnZa2xQoq8VlvmP4XGOtfOEXX70xpOgRrZWgBhQa5tMzJDBJm85Jh94s3i6H4ESHmxBpK-NVMpLIjCpG4XL_qI98qPJmtJq2hb5yiWhFyil-TROFAD0SsbeGz1NSmk3jNrouNzxns-wnLKugNkgS6_yKp7kBLr5p4ebHAYQ-XPqFAVVLVQ3b0Ac6Gdh4fassh8As8rrw0MHeVA");'></div>
+<div>
+<p class="text-base font-medium leading-normal">"These are so much fresher and more flavorful than the ones I used to buy at the grocery store. Worth every penny."</p>
+<p class="mt-3 text-sm font-normal leading-normal text-text-light/70 dark:text-text-dark/70">- Emily T.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>
