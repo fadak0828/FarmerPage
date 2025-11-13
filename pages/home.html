@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Goji Farmer - From Our Farm, With Honesty</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&amp;family=Lato:wght@400;700&amp;family=Work+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#D82E3F",
+            "background-light": "#F8F5F2",
+            "background-dark": "#221210",
+            "secondary": "#2E4636",
+            "tertiary": "#6B4F42",
+          },
+          fontFamily: {
+            "display": ["Work Sans", "sans-serif"],
+            "serif": ["Lora", "serif"],
+            "sans": ["Lato", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-sans">
+<div class="relative flex h-screen min-h-[700px] w-full flex-col overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img class="h-full w-full object-cover" data-alt="A smiling farmer wearing a hat stands in a field of goji berry bushes, holding a basket of freshly harvested red berries." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf-0ScN_quJ5xifIOFxjJ-Hsr-o2ng6WKZOWvUbMkdSZOqrdLWEyQQYOsoW5h97Tf_CRezG-e7-pPC512TmohUAxWmM9HQfM78AGaBYgitAqLUqF7IX8ApRAzaQ0XSXmxMCegP8CRSdHzkMR5VaEvJbMEfcrxt6mf7BkrrGbuSN_EFEzKXJNm7-3rSZpOWfv-fJlFYyrkyd3YKHDMEd84DknLfCTKAvPXUMTGhtBOeqI8uXfKTcdDxySKon8AQLIAAumV-2ucgVNd3"/>
+<div class="absolute inset-0 bg-black/50"></div>
+</div>
+<!-- UI Content -->
+<div class="relative z-10 flex h-full flex-col">
+<!-- Top Navigation Bar -->
+<header class="left-0 right-0 top-0 z-20 mx-auto w-full max-w-7xl px-6 py-4 sm:px-8 lg:px-12">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/20 pb-4">
+<div class="flex items-center gap-3 text-white">
+<svg class="size-6 text-primary" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-2.5-3.5h5v-2h-5v2zm0-3h5v-2h-5v2zm0-3h5v-2h-5v2z"></path></svg>
+<h2 class="text-xl font-bold tracking-tight text-white font-serif">Goji Farmer</h2>
+</div>
+<nav class="hidden items-center gap-8 text-white lg:flex">
+<a class="text-sm font-medium leading-normal transition-colors hover:text-primary" href="./home.html">Home</a>
+<a class="text-sm font-medium leading-normal transition-colors hover:text-primary" href="./about.html">Our Story</a>
+<a class="text-sm font-medium leading-normal transition-colors hover:text-primary" href="./product.html">Shop</a>
+<a class="text-sm font-medium leading-normal transition-colors hover:text-primary" href="./contact.html">Contact</a>
+</nav>
+<button class="hidden min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary text-white text-sm font-bold leading-normal tracking-wide transition-transform hover:scale-105 lg:flex">
+<span>Shop Our Harvest</span>
+</button>
+<button class="flex items-center justify-center lg:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<main class="flex flex-1 flex-col items-center justify-center text-center">
+<div class="mx-auto max-w-3xl px-6">
+<div class="flex flex-col items-center gap-6">
+<h1 class="font-serif text-5xl font-bold leading-tight tracking-tight text-white md:text-6xl lg:text-7xl">From Our Farm, With Honesty</h1>
+<p class="max-w-xl text-lg text-slate-200 dark:text-slate-300 md:text-xl">Sun-ripened goji berries, cultivated with care. Red fruit embracing nature, from our family to yours.</p>
+<button class="mt-4 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-primary text-white text-base font-bold leading-normal tracking-wide transition-transform hover:scale-105">
+<span>Discover Our Berries</span>
+</button>
+</div>
+<!-- Trust Badges -->
+<div class="mt-16 grid grid-cols-2 gap-8 text-white sm:grid-cols-3 sm:gap-12 md:mt-24">
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-white/10">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+</div>
+<span class="text-sm font-medium">100% Organic</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-white/10">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+</div>
+<span class="text-sm font-medium">Family Farmed</span>
+</div>
+<div class="col-span-2 flex flex-col items-center gap-2 sm:col-span-1">
+<div class="flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-white/10">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.9 11.2c-1.6-1.6-2.9-3.2-4.1-4.8 .4-1.9-.2-3.8-1.5-5.2-1.3-1.4-3.3-2-5.2-1.6-1.6 1.2-3.2 2.5-4.8 4.1-1.9-.4-3.8.2-5.2 1.5C-1.3 6.6-1.8 8.6-1.4 10.5c1.2 1.6 2.5 3.2 4.1 4.8-1.9.4-3.8-.2-5.2-1.5C-3.8 12.4-4.3 10.4-3.9 8.5L20.9 11.2z"></path><path d="M22 18c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4z"></path><path d="m2.6 15.2 2.9 2.9C6.8 19.4 9 21 12 21s5.2-1.6 6.5-2.9l2.9-2.9"></path></svg>
+</div>
+<span class="text-sm font-medium">Freshly Harvested</span>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

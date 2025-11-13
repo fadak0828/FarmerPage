@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Goji Farm - Benefits &amp; Recipes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&amp;family=Open+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#C85A3F",
+                        "background-light": "#FDFBF5",
+                        "background-dark": "#2a1e1a",
+                        "text-light": "#5D4037",
+                        "text-dark": "#e0d5d2",
+                        "accent-green": "#A3B18A",
+                        "card-light": "#FDFBF5",
+                        "card-dark": "#3c2d28",
+                        "border-light": "#e0d5d2",
+                        "border-dark": "#50403b",
+                    },
+                    fontFamily: {
+                        "display": ["Lora", "serif"],
+                        "body": ["Open Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Lora', serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="flex-grow">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-10 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-border-light dark:border-border-dark">
+<div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">local_florist</span>
+<h2 class="font-display text-xl font-bold text-text-light dark:text-text-dark">Goji Farm</h2>
+</div>
+<nav class="hidden md:flex flex-1 items-center justify-end gap-8">
+<div class="flex items-center gap-8">
+<a class="font-body text-sm font-medium hover:text-primary dark:hover:text-primary" href="./benefits.html">Benefits</a>
+<a class="font-body text-sm font-medium hover:text-primary dark:hover:text-primary" href="./benefits.html">Recipes</a>
+<a class="font-body text-sm font-medium hover:text-primary dark:hover:text-primary" href="./about.html">Our Story</a>
+<a class="font-body text-sm font-medium hover:text-primary dark:hover:text-primary" href="./product.html">Shop</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal transition-opacity hover:opacity-90">
+<span class="truncate">Buy Now</span>
+</button>
+</nav>
+<button class="md:hidden text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+<!-- HeroSection -->
+<div class="@container mb-16">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4 text-center" data-alt="Fresh goji berries on the vine in a sunlit field" style='background-image: linear-gradient(rgba(42, 30, 26, 0.3) 0%, rgba(42, 30, 26, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuARL07ikVwctSvH53qSCgEpIPwwVbja4x9LP7tyFM9ICLRKA1k54Mi2ndcdAjY57HP6MHHM2FEpye9MhEq9la-bjdf6HcHHdezZUCXhYZO7YFqq-fLPocVD_Co3ANKiyjkePYYtX-37Gj08895xLXO2ThDtAVAONXzXAKkun6N0pgQT5g46Jp6VLy7gVd6GNRSxZAf_TH7ur5ngQQw3J3lp4pf3nmumd-N_IufqUWrcmQaYbunVyunnLtZTUGg_vqBxBBujdmw6I4o5");'>
+<div class="flex flex-col gap-4">
+<h1 class="font-display text-white text-4xl font-bold leading-tight @[480px]:text-5xl @[480px]:font-bold">The Enduring Goodness of Goji Berries</h1>
+<p class="font-body text-white text-base font-normal leading-normal @[480px]:text-lg">Discover the traditional benefits and simple ways to enjoy our farm-fresh harvest.</p>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-wide transition-opacity hover:opacity-90">
+<span class="truncate">Shop Our Harvest</span>
+</button>
+</div>
+</div>
+</div>
+<!-- SectionHeader + TextGrid for Traditional Benefits -->
+<section class="mb-16">
+<h2 class="font-display text-3xl font-bold text-text-light dark:text-text-dark px-4 pb-4 pt-5 text-center">A Berry Steeped in Tradition</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-4">
+<div class="flex flex-1 flex-col gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 text-center items-center">
+<div class="text-primary text-4xl"><span class="material-symbols-outlined">energy_savings_leaf</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="font-display text-lg font-bold">Nourishing Vitality</h3>
+<p class="font-body text-sm font-normal leading-normal">A natural way to boost your energy and overall well-being.</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 text-center items-center">
+<div class="text-primary text-4xl"><span class="material-symbols-outlined">visibility</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="font-display text-lg font-bold">Supporting Vision</h3>
+<p class="font-body text-sm font-normal leading-normal">Traditionally used to help maintain healthy eye function.</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 text-center items-center">
+<div class="text-primary text-4xl"><span class="material-symbols-outlined">shield</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="font-display text-lg font-bold">A Source of Antioxidants</h3>
+<p class="font-body text-sm font-normal leading-normal">Rich in compounds that help protect the body from oxidative stress.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Accordion for Scientific Perspective -->
+<section class="mb-16">
+<h2 class="font-display text-3xl font-bold text-text-light dark:text-text-dark px-4 pb-4 pt-5 text-center">An Honest Look at the Science</h2>
+<div class="space-y-4 max-w-3xl mx-auto p-4">
+<details class="group rounded-lg bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark p-4">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium">
+<span class="font-display font-bold">Vitamin C &amp; Immune Support</span>
+<span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="mt-4 text-sm leading-relaxed">
+                                Goji berries are a good source of Vitamin C, an essential nutrient known for its role in supporting a healthy immune system. While not a cure-all, incorporating them into a balanced diet can contribute to your daily intake.
+                            </div>
+</details>
+<details class="group rounded-lg bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark p-4">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium">
+<span class="font-display font-bold">Zeaxanthin &amp; Eye Health</span>
+<span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="mt-4 text-sm leading-relaxed">
+                                Goji berries contain zeaxanthin, an antioxidant that concentrates in the retina. Some studies suggest a diet rich in zeaxanthin may help protect the eyes from age-related conditions. Further research is ongoing.
+                            </div>
+</details>
+</div>
+</section>
+<!-- Recipe Cards Section -->
+<section class="mb-16">
+<h2 class="font-display text-3xl font-bold text-text-light dark:text-text-dark px-4 pb-4 pt-5 text-center">Simple Ways to Enjoy Goji Berries</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 p-4">
+<!-- Recipe Card 1 -->
+<div class="flex flex-col overflow-hidden rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+<img class="h-48 w-full object-cover" data-alt="A warm mug of goji berry tea steaming on a wooden table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL2ho9q09CnrfccjMhWYMrubn8QqxRJIdhV72awXYS9IOI913-faMrM0UZMe5RP5RAxepevus-3y6yZNiGGzz3fKNAfg03mzHAffqGnDzY5Ph5BhH9DHCitOi5DOQYVmWCFRFqfE8dOIDqEZ0ZsBrUABaNSsVJH8G_rjAYau_ExPSLe6xJDbHos5LJedjpbYVagxr6JrzjgELMMA_1LKDMGPpGZUddo5Rda48AiowZmAAaXReGhlo0TxfeNimb4dOMvF4YR9Vn4_zD"/>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-display text-xl font-bold mb-2">Warming Goji Berry Tea</h3>
+<p class="font-body text-sm mb-4 flex-grow">A soothing and simple infusion to enjoy any time of day.</p>
+<button class="mt-auto w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/30 text-primary text-sm font-bold leading-normal transition-colors hover:bg-primary/30 dark:hover:bg-primary/40">
+<span class="truncate">View Recipe</span>
+</button>
+</div>
+</div>
+<!-- Recipe Card 2 -->
+<div class="flex flex-col overflow-hidden rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+<img class="h-48 w-full object-cover" data-alt="A clear jar of homemade goji berry syrup with a wooden spoon." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7aQJ0s7NWnHtAkwgqhy7ZrXE5nZpcAn3nTM67gVRjpXJ3RfYaB9x8Ouo5luhg09VALQufxzuszf9GCkxutVCw3UXuGRQXXt0WJMB34iSBGH4teTej_OwefVg0_Y84sI1WrO63SzclntO3Vffl7Ysh-I3vtWkc5KFDcX6UIVm70oUlIuc9riq2cnpJyKsCslLPdgnyH5F_nkJBGMhLvb8T90Pxol8ylcTDZ7srSIyW3GX_vn_8vBtXSEk8-eAkaBPFYx1-JA065Jou"/>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-display text-xl font-bold mb-2">Homemade Goji Berry Syrup</h3>
+<p class="font-body text-sm mb-4 flex-grow">A versatile, naturally sweet syrup for pancakes, yogurt, or drinks.</p>
+<button class="mt-auto w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/30 text-primary text-sm font-bold leading-normal transition-colors hover:bg-primary/30 dark:hover:bg-primary/40">
+<span class="truncate">View Recipe</span>
+</button>
+</div>
+</div>
+<!-- Recipe Card 3 -->
+<div class="flex flex-col overflow-hidden rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+<img class="h-48 w-full object-cover" data-alt="A vibrant salad bowl with goji berries sprinkled on top." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfBltVKBBJN9bSYV4DfR4WOKrNH5NQ169xqWC-05y3XSAn_3l6vBaUgGl43tvdzbyJdIYlwf8Tlfx9vhyUPpV63bb3owWZsuDf4HXJZGcOL_3S7GDjAQS_CvyoNtXa3Hlfzyj6aO_sGUfbigqr-XHN6kvBs94r-F53ckpT_Jf-aCaC3Y0vEaJMVMw5jEN21KcbqaoYlWHKp-rBdsagdCQ5MKegyVczhyh_uBZq0W_wDVNdCbI5SGE8uBa4nSLEpltcaYLebWIcLeQu"/>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-display text-xl font-bold mb-2">Goji in Savory Dishes</h3>
+<p class="font-body text-sm mb-4 flex-grow">Add a touch of sweetness and nutrition to salads, grains, and trail mixes.</p>
+<button class="mt-auto w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/30 text-primary text-sm font-bold leading-normal transition-colors hover:bg-primary/30 dark:hover:bg-primary/40">
+<span class="truncate">Get Ideas</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Farmer's Note Callout -->
+<section class="mb-16">
+<div class="mx-auto max-w-3xl rounded-lg border-2 border-dashed border-accent-green/70 bg-green-50/30 dark:bg-accent-green/10 p-8 text-center">
+<h3 class="font-display text-2xl font-bold mb-4 text-text-light dark:text-text-dark">A Note from Our Farm</h3>
+<p class="font-body text-base italic mb-4 leading-relaxed">"Our family's favorite way to enjoy goji berries is straight from the bag as a simple snack, or steeped in our morning oatmeal. It's a little taste of the harvest that connects us to the land every day. We hope you enjoy them just as much."</p>
+<p class="font-display font-bold text-text-light dark:text-text-dark">- The Farmers at Goji Farm</p>
+</div>
+</section>
+<!-- Product Spotlight Carousel -->
+<section>
+<h2 class="font-display text-3xl font-bold text-text-light dark:text-text-dark px-4 pb-6 pt-5 text-center">Ready to Try Them?</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 p-4">
+<!-- Product 1 -->
+<div class="text-center">
+<div class="mb-4 overflow-hidden rounded-lg border border-border-light dark:border-border-dark">
+<img class="h-64 w-full object-cover transition-transform hover:scale-105" data-alt="A burlap sack filled with dried goji berries." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnBnipNI_m-9nwsFXY9my8RHq0RHjmAQLPUuuUD7lL2rkLGqqFr-TXIBGyoekKQ6Oq7uhRLzmovyoiR7Mj28Da9LCT_GMcYywtD-SWc7w8a9VTT3an8TJWaFMHm4_4Teeiy6KsFcGpY18uhOlWaio1wvSOxVLt5tJcIWBQZCyX3gW9_L7rFeMyedsoDpLxmHGrnPX_g15BAoPS7fC618wCug3glcK3q78VYWF2UWreyNgZgOfKpELn6kKKlcmGoGOzU-76MROc5U77"/>
+</div>
+<h4 class="font-display font-bold text-lg">Dried Goji Berries</h4>
+<p class="font-body text-sm mb-2">8 oz Pouch</p>
+<a class="font-body text-sm font-bold text-primary hover:underline" href="#">Shop Now</a>
+</div>
+<!-- Product 2 -->
+<div class="text-center">
+<div class="mb-4 overflow-hidden rounded-lg border border-border-light dark:border-border-dark">
+<img class="h-64 w-full object-cover transition-transform hover:scale-105" data-alt="A bottle of goji berry juice next to a glass." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6tcIp6M9nTAMPCmzRdhTplRv9iqoV_B6ZOd-1BvbvKcSsa6IdXvMdGCvLoH5FUomSfrPE--COyM8CTcW5A2dV5jlMQIG4dBRfLeL3aVOJxDk_VFa1W1qr-vuPp9GcdRLuY48omUiFSAvqSD5fywA5D7Ir6IKnR-pdP9PhkPbo6sVCVvODquTaH5PRTyjdw5DLKpKZKk7xgXvd43yY-9_ehKrN8pj8DNMNoyMjyMP9SvblilVASDB887AalAd4ZnbZqVvYMOkiL9uA"/>
+</div>
+<h4 class="font-display font-bold text-lg">Goji Berry Juice</h4>
+<p class="font-body text-sm mb-2">32 fl oz Bottle</p>
+<a class="font-body text-sm font-bold text-primary hover:underline" href="#">Shop Now</a>
+</div>
+<!-- Product 3 -->
+<div class="text-center">
+<div class="mb-4 overflow-hidden rounded-lg border border-border-light dark:border-border-dark">
+<img class="h-64 w-full object-cover transition-transform hover:scale-105" data-alt="A small bag of goji berry powder with a scoop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5JqR6z1V3hC9KhcdTOCS0DH7cEbtwymwAjfp-eUKH3u81Wg8YJ8fQ7Ecy5Nt-bb2fEK7J1DW2ltMLmDtE02T8mnBAAe47BNb3j3f-JmqJpnt-q71vtOv_qJ2_BdlYzIJCi2LmjIGvbEIhnuYGrwk44z_pwWg2rCfS8OYAihje9jubyXoN6Pcu9ZCTBySho4xuCWMTlLp0emLtcap78TRUM0O5xIPywhCoc4NcOwMQ-Z20HjtoyskB0fs4S7EUO6WlqAnwSZo1LzYu"/>
+</div>
+<h4 class="font-display font-bold text-lg">Goji Berry Powder</h4>
+<p class="font-body text-sm mb-2">4 oz Bag</p>
+<a class="font-body text-sm font-bold text-primary hover:underline" href="#">Shop Now</a>
+</div>
+</div>
+</section>
+</main>
+</div>
+</div>
+</body></html>
